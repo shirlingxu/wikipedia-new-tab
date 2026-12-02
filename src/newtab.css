@@ -74,7 +74,6 @@ body {
   padding: 9vh 24px 96px;
 }
 
-/* Title, set like a Wikipedia article heading */
 h1 {
   margin: 0 0 16px;
   padding-bottom: 2px;
@@ -88,7 +87,6 @@ h1 {
 
 .desc { margin: 0 0 16px; font-size: 14px; line-height: 1.5; color: var(--muted); }
 
-/* Lead image, floated right like a Wikipedia thumbnail */
 .thumb {
   float: right;
   width: 232px;
@@ -121,10 +119,10 @@ h1 {
   cursor: pointer;
   transition: background-color 100ms ease, border-color 100ms ease, color 100ms ease;
 }
-/* Secondary: reads like a Wikipedia link */
+
 .btn:hover { color: var(--link-hover); text-decoration: underline; }
 .btn:active { color: var(--link-active); }
-/* Primary: Wikipedia's light gray button */
+
 .btn.primary { background: var(--primary); border-color: var(--primary); color: var(--primary-text); }
 .btn.primary:hover { background: var(--primary-hover); border-color: var(--primary-hover); color: var(--primary-text); text-decoration: none; }
 .btn.primary:active { background: var(--primary-active); border-color: var(--primary-active); color: var(--primary-text); }

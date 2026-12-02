@@ -1,0 +1,178 @@
+:root {
+  --bg: #ffffff;
+  --text: #202122;
+  --muted: #54595d;
+  --border: #a2a9b1;
+  --border-soft: #c8ccd1;
+  --surface: #f8f9fa;
+  --hover: #eaecf0;
+  --accent: #3366cc;
+  --primary: #eaecf0;
+  --primary-hover: #f8f9fa;
+  --primary-active: #dadde3;
+  --primary-text: #202122;
+  --link: #4068c4;
+  --link-hover: #3a58a2;
+  --link-active: #233566;
+  --skeleton: #eaecf0;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #101418;
+    --text: #eaecf0;
+    --muted: #a2a9b1;
+    --border: #54595d;
+    --border-soft: #3a3f45;
+    --surface: #1b1f23;
+    --hover: #2a2f35;
+    --accent: #6b9eff;
+    --primary: #2a2f35;
+    --primary-hover: #1b1f23;
+    --primary-active: #3a3f45;
+    --primary-text: #eaecf0;
+    --link: #6b9eff;
+    --link-hover: #88b0ff;
+    --link-active: #4a7fe0;
+    --skeleton: #1b1f23;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #101418;
+  --text: #eaecf0;
+  --muted: #a2a9b1;
+  --border: #54595d;
+  --border-soft: #3a3f45;
+  --surface: #1b1f23;
+  --hover: #2a2f35;
+  --accent: #6b9eff;
+  --primary: #2a2f35;
+  --primary-hover: #1b1f23;
+  --primary-active: #3a3f45;
+  --primary-text: #eaecf0;
+  --link: #6b9eff;
+  --link-hover: #88b0ff;
+  --link-active: #4a7fe0;
+  --skeleton: #1b1f23;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Lato, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 9vh 24px 96px;
+}
+
+/* Title, set like a Wikipedia article heading */
+h1 {
+  margin: 0 0 16px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid var(--border);
+  font-family: "Linux Libertine", "Georgia", "Times", serif;
+  font-size: clamp(26px, 4.5vw, 32px);
+  line-height: 1.3;
+  font-weight: 400;
+  color: var(--text);
+}
+
+.desc { margin: 0 0 16px; font-size: 14px; line-height: 1.5; color: var(--muted); }
+
+/* Lead image, floated right like a Wikipedia thumbnail */
+.thumb {
+  float: right;
+  width: 232px;
+  max-width: 45%;
+  margin: 4px 0 16px 24px;
+  padding: 3px;
+  border: 1px solid var(--border-soft);
+  background: var(--surface);
+}
+.thumb img { display: block; width: 100%; height: auto; }
+
+.extract { margin: 0 0 28px; font-size: 15px; line-height: 1.65; }
+
+.actions { clear: both; display: flex; flex-wrap: wrap; gap: 8px; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 32px;
+  padding: 5px 12px;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  background: transparent;
+  color: var(--link);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 100ms ease, border-color 100ms ease, color 100ms ease;
+}
+/* Secondary: reads like a Wikipedia link */
+.btn:hover { color: var(--link-hover); text-decoration: underline; }
+.btn:active { color: var(--link-active); }
+/* Primary: Wikipedia's light gray button */
+.btn.primary { background: var(--primary); border-color: var(--primary); color: var(--primary-text); }
+.btn.primary:hover { background: var(--primary-hover); border-color: var(--primary-hover); color: var(--primary-text); text-decoration: none; }
+.btn.primary:active { background: var(--primary-active); border-color: var(--primary-active); color: var(--primary-text); }
+.btn:focus-visible { outline: 0; border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--bg); }
+.theme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+kbd {
+  font: inherit;
+  font-size: 11px;
+  font-weight: 400;
+  padding: 0 5px;
+  border-radius: 2px;
+  background: rgba(127, 127, 127, 0.2);
+  color: inherit;
+}
+
+.skeleton .bar { height: 14px; margin-bottom: 14px; border-radius: 2px; background: var(--skeleton); }
+.skeleton .title { height: 34px; width: 55%; margin-bottom: 18px; }
+.skeleton .short { width: 30%; margin-bottom: 24px; }
+.skeleton .mid { width: 70%; }
+@media (prefers-reduced-motion: no-preference) {
+  .skeleton .bar { animation: pulse 1.4s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: 0.5; } }
+}
+
+footer {
+  position: fixed;
+  left: 24px;
+  bottom: 18px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.theme-toggle {
+  position: fixed;
+  right: 20px;
+  bottom: 14px;
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 2px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  transition: background 100ms ease, color 100ms ease;
+}
+.theme-toggle:hover { background: var(--hover); color: var(--text); }
+.theme-toggle svg { width: 18px; height: 18px; }
+[hidden] { display: none !important; }

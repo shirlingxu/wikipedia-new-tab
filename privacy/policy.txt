@@ -1,0 +1,24 @@
+# Privacy Policy
+
+Last updated December 1, 2026
+
+Thank you for using Wikipedia New Tab! This privacy policy describes how the extension handles information.
+
+1. Data Collection and Storage
+Wikipedia New Tab does not collect, store, or process any personal information or user data.
+The extension retrieves random Wikipedia articles to display when users open a new tab. It does not collect browsing history, search activity, personally identifiable information, or other user-generated data.
+
+2. How Data is Used
+Core functionality: The extension uses Wikipedia to retrieve and show a random article when a user opens a new tab.
+No tracking: The extension does not monitor browsing activity, track users, or collect analytics.
+No local storage: The extension does not store personal information or user data.
+
+3. Data Sharing and Disclosure
+Wikipedia New Tab does not sell, share, rent, or disclose any personal information to third parties. No user data is transmitted to external servers.
+The extension only uses Wikipedia to retrieve articles.
+
+4. Data Retention
+Since the extension does not collect or store personal information, there is no user data retention period.
+
+5. Contact Information
+If you have any comments or questions about this privacy policy or the extension's data handling practices, please contact shirlingxu@gmail.com.

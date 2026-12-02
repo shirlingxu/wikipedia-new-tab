@@ -5,7 +5,7 @@ Extension to open a new tab with a random Wikipedia article
 
 ## Install
 
-Available on Chrome, Edge, Firefox soon.
+Available on Chrome, Edge, and Firefox soon.
 
 ## Support and feedback
 
